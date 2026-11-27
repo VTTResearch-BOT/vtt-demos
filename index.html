@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Interactive demonstrations · Viscous Time Technologies</title>
+<meta name="description" content="Interactive demonstrations of Viscous Time Technologies, replaying recorded results of their validation programmes.">
+<style>
+:root{--ink:#16233B;--muted:#5d6678;--line:#dfe3ea;--blue:#2B7BD6}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:#f6f7f9}
+.vt-bar{background:var(--ink);display:flex;align-items:center;justify-content:space-between;gap:16px;padding:8px 20px;font-weight:500;font-size:14px}
+.vt-bar a{color:#fff;text-decoration:none;display:flex;align-items:center}
+.vt-bar img{height:26px;width:auto;display:block}
+.vt-bar .vt-back{opacity:.85;border:1px solid rgba(255,255,255,.4);border-radius:6px;padding:6px 12px}
+.vt-bar .vt-back:hover{opacity:1;border-color:#fff}
+main{max-width:860px;margin:0 auto;padding:40px 20px 24px}
+h1{font-size:30px;line-height:1.2;margin:0 0 10px}
+.lead{color:var(--muted);margin:0 0 28px;max-width:62ch}
+ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+li a{display:block;background:#fff;border:1px solid var(--line);border-radius:10px;padding:16px 18px;color:inherit;text-decoration:none}
+li a:hover{border-color:var(--blue)}
+li a:focus-visible,.vt-bar a:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+li b{display:block;font-size:17px}
+li span{color:var(--muted);font-size:14.5px}
+footer{max-width:860px;margin:0 auto;padding:0 20px 32px;color:var(--muted);font-size:13px}
+</style>
+</head>
+<body>
+<div class="vt-bar"><a href="https://vtt-tech.com" aria-label="Viscous Time Technologies home"><img src="viscous-time-logo.svg" alt="Viscous Time Technologies" width="100" height="26"></a><a class="vt-back" href="https://vtt-tech.com">Back to vtt-tech.com</a></div>
+<main>
+<h1>Interactive demonstrations</h1>
+<p class="lead">Each demonstration replays recorded results from the validation programme of the Viscous Time Research Team, side by side with established methods.</p>
+<ul>
+<li><a href="ic-radar.html"><b>IC Radar Signal Restoration</b><span>Detecting weak targets in noise, jamming and clutter</span></a></li>
+<li><a href="predictive-combustion-control.html"><b>Predictive Combustion Control</b><span>Early warning of instability in gas turbines and knock control in engines</span></a></li>
+<li><a href="autonomous-control.html"><b>Viscous Time Autonomous Control</b><span>A safety layer for vehicles, robots and drones</span></a></li>
+<li><a href="monte-carlo.html"><b>Viscous Time Monte Carlo (Coherence-Guided)</b><span>Rare-event risk and AI reliability testing with fewer scenarios</span></a></li>
+<li><a href="occn.html"><b>OCCN</b><span>Exact, self-monitoring and compact neural networks</span></a></li>
+</ul>
+</main>
+<footer>Technical details are available to qualified partners under a non-disclosure agreement. Contact: info@vtt-tech.com</footer>
+</body>
+</html>
